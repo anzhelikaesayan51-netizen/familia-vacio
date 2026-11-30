@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La familia de Lucía – A1</title>
+<style>
+:root{--bg:#f7f9fb;--ink:#1c2733;--muted:#566474;--card:#fff;--line:#d5dde5;--art:#eaf2f7;--a:#1b6f8f;--b:#c2500f;--ok:#1d7a3a;--bad:#b3261e;--main:var(--a)}
+@media (prefers-color-scheme:dark){:root{--bg:#12171c;--ink:#e9eef2;--muted:#a4afba;--card:#1a2128;--line:#33404c;--art:#26323d;--a:#6fc4e0;--b:#f5a070;--ok:#6fd08a;--bad:#ff8a80}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.5 "Trebuchet MS",Verdana,sans-serif}
+main{max-width:980px;margin:0 auto;padding:22px 16px 60px}
+h1{font-size:2rem;margin:0 0 .2em}
+h2{font-size:1.3rem;margin:1.2em 0 .4em}
+p{margin:.4em 0}
+.sub{color:var(--muted)}
+button{font:inherit;font-weight:700;border-radius:12px;border:2px solid var(--ink);background:var(--card);color:var(--ink);padding:10px 18px;cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--main);outline-offset:2px}
+.how{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:6px 20px 14px}
+.how ol{padding-left:1.3em;margin:.3em 0}
+.say{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;margin-top:8px}
+.say b{color:var(--muted)}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.pick button{padding:26px 10px;font-size:1.5rem;color:#fff;border:0}
+#pA{background:#1b6f8f}#pB{background:#b24a0c}
+#game{display:none}
+.top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;border-bottom:4px solid var(--main);padding-bottom:10px;margin-bottom:14px}
+.who{font-size:1.5rem;font-weight:800;color:var(--main)}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:.9rem;color:var(--muted);margin:0 0 12px}
+.dot{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px}
+.dot.kn{background:var(--card);border:2px solid var(--line)}
+.dot.u{background:repeating-linear-gradient(45deg,#ffe9a8 0 5px,#fff 5px 10px);border:2px dashed #d9a400}
+.grp{font-weight:800;color:var(--muted);margin:18px 0 6px;font-size:1rem}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:14px}
+.p{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:12px;display:grid;grid-template-columns:104px 1fr;gap:12px}
+.art{background:var(--art);border-radius:12px;display:flex;align-items:flex-end;justify-content:center;padding:6px 4px 4px}
+.art svg{width:100%;height:auto;display:block}
+.nm{font-size:1.3rem;font-weight:800;line-height:1.2}
+.ph{color:var(--muted);font-size:.9rem;font-style:italic;margin:2px 0 6px}
+.f{display:grid;grid-template-columns:78px 1fr;gap:6px;align-items:center;margin:5px 0}
+.f label,.f .l{color:var(--muted);font-size:.85rem}
+.kv{font-weight:700}
+input,select{font:inherit;width:100%;padding:6px 8px;border-radius:9px;border:2px dashed #d9a400;background:#fff9e6;color:#1c2733}
+input.ok,select.ok{border:2px solid var(--ok);background:transparent;color:var(--ink)}
+input.bad,select.bad{border:2px solid var(--bad);background:transparent;color:var(--ink)}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:18px}
+#msg{font-weight:700}
+.go{background:var(--main);color:#fff;border-color:var(--main)}
+.tips{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:6px 18px 12px;margin-top:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0}
+.chips span{border:2px solid var(--line);border-radius:20px;padding:2px 12px;font-size:.95rem}
+@media (max-width:520px){.pick{grid-template-columns:1fr}.p{grid-template-columns:88px 1fr}}
+</style>
+</head>
+<body>
+<main>
+
+<section id="intro">
+ <h1>La familia de Lucía</h1>
+ <p class="sub">Trabajáis en pareja. Cada persona tiene información diferente.</p>
+ <div class="how">
+  <h2>¿Cómo se juega?</h2>
+  <ol>
+   <li>Elige tu letra: <b>A</b> o <b>B</b>. Tu compañero/a elige la otra.</li>
+   <li>Mira las fotos y las descripciones de la familia. Algunos datos están <b>vacíos (amarillo)</b>.</li>
+   <li>Pregunta a tu compañero/a y completa los datos.</li>
+   <li><b>No mires</b> la pantalla de tu compañero/a.</li>
+  </ol>
+  <div class="say">
+   <b>Pregunta</b><span>¿Quién es Carmen? · ¿Cuántos años tiene? · ¿En qué trabaja? · ¿Cómo es?</span>
+   <b>Respuesta</b><span>Es la abuela de Lucía. · Tiene 68 años. · Es cocinera. · Es simpática.</span>
+  </div>
+ </div>
+ <h2>¿Quién eres?</h2>
+ <div class="pick">
+  <button id="pA" onclick="start('A')">Soy A</button>
+  <button id="pB" onclick="start('B')">Soy B</button>
+ </div>
+</section>
+
+<section id="game">
+ <div class="top">
+  <div class="who" id="who"></div>
+  <button onclick="back()">Cambiar de letra</button>
+ </div>
+ <p class="legend">
+  <span><i class="dot kn"></i>Dato que tienes</span>
+  <span><i class="dot u"></i>Dato que debes preguntar</span>
+ </p>
+ <div id="fam"></div>
+ <div class="bar">
+  <button class="go" onclick="check()">Comprobar</button>
+  <button onclick="reset()">Borrar todo</button>
+  <span id="msg" role="status"></span>
+ </div>
+ <div class="tips">
+  <h2>Ayuda</h2>
+  <p>¿Quién es …? · ¿Cuántos años tiene …? · ¿En qué trabaja …? · ¿Cómo es …? · ¿Puedes repetir, por favor?</p>
+  <p class="sub">Relación: abuelo/a, padre, madre, hermano, tío/a. Profesión: profesor/a, médico/a, cocinero/a, ingeniero/a, arquitecto/a, estudiante.</p>
+  <p class="sub">Aspecto físico: alto/a ↔ bajo/a · delgado/a · rubio/a · moreno/a · pelo corto ↔ largo · lleva gafas · tiene barba.</p>
+  <p class="sub">Carácter:</p>
+  <div class="chips"><span>simpático/a</span><span>serio/a</span><span>divertido/a</span><span>trabajador/a</span><span>tímido/a</span><span>alegre</span></div>
+  <p><b>Juego extra:</b> describe a una persona sin decir su nombre («Es alta, rubia y trabajadora»). Tu compañero/a adivina quién es.</p>
+ </div>
+</section>
+
+</main>
+<script>
+function fig(o){
+ var H=o.H,t=168-H,r=o.kid?14:12,cx=50,cy=t+r+1,ty=cy+r+3,th=H*0.36,w=o.thin?26:34,by=ty+th,lh=168-by,s='';
+ s+='<svg viewBox="0 0 100 175" role="img" aria-label="'+o.alt+'">';
+ s+='<ellipse cx="50" cy="170" rx="30" ry="3" fill="rgba(0,0,0,.14)"/>';
+ s+='<rect x="'+(cx-w/2+3)+'" y="'+by+'" width="9" height="'+lh+'" rx="3" fill="'+o.pants+'"/>';
+ s+='<rect x="'+(cx+w/2-12)+'" y="'+by+'" width="9" height="'+lh+'" rx="3" fill="'+o.pants+'"/>';
+ s+='<rect x="'+(cx-w/2-6)+'" y="'+(ty+2)+'" width="7" height="'+(th*0.9)+'" rx="3.5" fill="'+o.shirt+'"/>';
+ s+='<rect x="'+(cx+w/2-1)+'" y="'+(ty+2)+'" width="7" height="'+(th*0.9)+'" rx="3.5" fill="'+o.shirt+'"/>';
+ s+='<rect x="'+(cx-w/2)+'" y="'+ty+'" width="'+w+'" height="'+th+'" rx="6" fill="'+o.shirt+'"/>';
+ s+='<rect x="'+(cx-4)+'" y="'+(cy+r-3)+'" width="8" height="7" fill="'+o.skin+'"/>';
+ if(o.long)s+='<rect x="'+(cx-r-2)+'" y="'+(cy-3)+'" width="'+(2*r+4)+'" height="'+(r+17)+'" rx="7" fill="'+o.hair+'" stroke="rgba(0,0,0,.15)"/>';
+ s+='<circle cx="'+cx+'" cy="'+cy+'" r="'+r+'" fill="'+o.skin+'"/>';
+ s+='<path d="M'+(cx-r-1)+','+cy+' A'+(r+1)+','+(r+1)+' 0 0 1 '+(cx+r+1)+','+cy+' L'+(cx+r-3)+','+(cy-r*0.25)+' Q'+cx+','+(cy-r*0.65)+' '+(cx-r+3)+','+(cy-r*0.25)+' Z" fill="'+o.hair+'" stroke="rgba(0,0,0,.18)"/>';
+ if(o.beard)s+='<path d="M'+(cx-r+1)+','+(cy+2)+' Q'+(cx-r+2)+','+(cy+r+6)+' '+cx+','+(cy+r+6)+' Q'+(cx+r-2)+','+(cy+r+6)+' '+(cx+r-1)+','+(cy+2)+' Q'+cx+','+(cy+9)+' '+(cx-r+1)+','+(cy+2)+' Z" fill="'+o.hair+'"/>';
+ s+='<circle cx="'+(cx-4.5)+'" cy="'+(cy-1)+'" r="1.7" fill="#222"/><circle cx="'+(cx+4.5)+'" cy="'+(cy-1)+'" r="1.7" fill="#222"/>';
+ s+='<path d="M'+(cx-4)+','+(cy+4.5)+' Q'+cx+','+(cy+8)+' '+(cx+4)+','+(cy+4.5)+'" stroke="#7a2e2e" stroke-width="1.6" fill="none" stroke-linecap="round"/>';
+ if(o.gl)s+='<circle cx="'+(cx-5)+'" cy="'+(cy-1)+'" r="4.3" fill="none" stroke="#222" stroke-width="1.4"/><circle cx="'+(cx+5)+'" cy="'+(cy-1)+'" r="4.3" fill="none" stroke="#222" stroke-width="1.4"/><line x1="'+(cx-1)+'" y1="'+(cy-1)+'" x2="'+(cx+1)+'" y2="'+(cy-1)+'" stroke="#222" stroke-width="1.4"/>';
+ return s+'</svg>';
+}
+var W='#e9ecef';
+var P=[
+ {n:'Antonio',g:'Abuelos',r:['abuelo'],a:['70'],p:['profesor'],c:'serio',cd:'serio',
+  ph:'Es bajo y delgado. Tiene el pelo blanco y lleva gafas.',
+  art:{H:128,skin:'#e8b894',hair:W,shirt:'#5b7fa6',pants:'#3f4a5a',thin:1,gl:1,alt:'Abuelo bajo y delgado, pelo blanco, con gafas'}},
+ {n:'Carmen',g:'Abuelos',r:['abuela'],a:['68'],p:['cocinera','cocinero'],c:'simpatico',cd:'simpática',
+  ph:'Es baja. Tiene el pelo blanco y corto.',
+  art:{H:120,skin:'#efc3a3',hair:W,shirt:'#b5527a',pants:'#b5527a',alt:'Abuela baja con el pelo blanco y corto'}},
+ {n:'Javier',g:'Padres y tío',r:['padre'],a:['45'],p:['medico','medica'],c:'divertido',cd:'divertido',
+  ph:'Es alto y moreno. Tiene el pelo corto y barba.',
+  art:{H:160,skin:'#c98f66',hair:'#2a1d17',shirt:'#3b8f6a',pants:'#2f3b52',beard:1,alt:'Padre alto, moreno, con barba'}},
+ {n:'Marta',g:'Padres y tío',r:['madre'],a:['43'],p:['arquitecta','arquitecto'],c:'trabajador',cd:'trabajadora',
+  ph:'Es delgada y rubia. Tiene el pelo largo.',
+  art:{H:146,skin:'#f0c7a8',hair:'#e6c35c',shirt:'#d9822b',pants:'#2f3b52',thin:1,long:1,alt:'Madre delgada, rubia, con el pelo largo'}},
+ {n:'Pablo',g:'Padres y tío',r:['tio'],a:['40'],p:['ingeniero'],c:'timido',cd:'tímido',
+  ph:'Es muy alto y delgado. Es moreno y lleva gafas.',
+  art:{H:166,skin:'#d9a47a',hair:'#2a1d17',shirt:'#6b5bb5',pants:'#3a3a3a',thin:1,gl:1,alt:'Tío muy alto y delgado, moreno, con gafas'}},
+ {n:'Diego',g:'Hermano de Lucía',r:['hermano'],a:['10'],p:['estudiante'],c:'alegre',cd:'alegre',
+  ph:'Es bajo y rubio. Tiene el pelo corto.',
+  art:{H:100,kid:1,skin:'#f0c7a8',hair:'#e6c35c',shirt:'#e2574c',pants:'#3b5b9a',alt:'Hermano pequeño, rubio, con el pelo corto'}}
+];
+var DISP={Antonio:['abuelo','70 años','profesor'],Carmen:['abuela','68 años','cocinera'],Javier:['padre','45 años','médico'],
+ Marta:['madre','43 años','arquitecta'],Pablo:['tío','40 años','ingeniero'],Diego:['hermano','10 años','estudiante']};
+var show={A:{Antonio:'pc',Carmen:'ra',Javier:'rp',Marta:'ac',Pablo:'rpc',Diego:'a'},
+          B:{Antonio:'ra',Carmen:'pc',Javier:'ac',Marta:'rp',Pablo:'a',Diego:'rpc'}};
+var L={r:'Relación',a:'Edad',p:'Profesión',c:'Carácter'};
+var ADJ=[['simpatico','simpático/a'],['serio','serio/a'],['divertido','divertido/a'],['trabajador','trabajador/a'],['timido','tímido/a'],['alegre','alegre']];
+function norm(s){
+ s=s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\b(anos?)\b/g,'');
+ s=s.replace(/\s+de lucia$/,'').replace(/^((es|tiene|la|el|un|una)\s+)+/,'');
+ return s.replace(/\s+/g,' ').trim();
+}
+function start(x){
+ document.documentElement.style.setProperty('--main',x==='A'?'var(--a)':'var(--b)');
+ document.getElementById('who').textContent='Estudiante '+x;
+ var h='',g='';
+ P.forEach(function(p,i){
+  if(p.g!==g){g=p.g;h+=(h?'</div>':'')+'<div class="grp">'+g+'</div><div class="row">'}
+  var kn=show[x][p.n];
+  h+='<div class="p"><div class="art">'+fig(p.art)+'</div><div><div class="nm">'+p.n+'</div><div class="ph">'+p.ph+'</div>';
+  ['r','a','p','c'].forEach(function(k){
+   var idx={r:0,a:1,p:2}[k];
+   h+='<div class="f">';
+   if(kn.indexOf(k)>-1){
+    h+='<span class="l">'+L[k]+'</span><span class="kv">'+(k==='c'?p.cd:DISP[p.n][idx])+'</span>';
+   }else if(k==='c'){
+    h+='<label for="c'+i+'">'+L[k]+'</label><select id="c'+i+'" data-i="'+i+'" data-k="c"><option value="">¿Cómo es?</option>'+
+     ADJ.map(function(a){return '<option value="'+a[0]+'">'+a[1]+'</option>'}).join('')+'</select>';
+   }else{
+    h+='<label for="'+k+i+'">'+L[k]+'</label><input id="'+k+i+'" data-i="'+i+'" data-k="'+k+'" autocomplete="off" placeholder="pregunta…">';
+   }
+   h+='</div>';
+  });
+  h+='</div></div>';
+ });
+ document.getElementById('fam').innerHTML=h+'</div>';
+ document.getElementById('msg').textContent='';
+ document.getElementById('intro').style.display='none';
+ document.getElementById('game').style.display='block';
+ window.scrollTo(0,0);
+}
+function check(){
+ var els=document.querySelectorAll('#fam input,#fam select'),ok=0,empty=0;
+ els.forEach(function(el){
+  var p=P[el.dataset.i],k=el.dataset.k,v=k==='c'?el.value:norm(el.value);
+  el.classList.remove('ok','bad');
+  if(!v){empty++;return}
+  var good=k==='c'?v===p.c:k==='r'?p.r.indexOf(v)>-1:k==='a'?p.a.indexOf(v)>-1:p.p.some(function(s){return s===v});
+  el.classList.add(good?'ok':'bad');
+  if(good)ok++;
+ });
+ var m=document.getElementById('msg');
+ m.style.color=ok===els.length?'var(--ok)':'var(--ink)';
+ m.textContent=ok===els.length?'¡Muy bien! Todo correcto.':ok+' de '+els.length+' correctas'+(empty?' · faltan '+empty:'')+'. Revisa los campos en rojo.';
+}
+function reset(){
+ document.querySelectorAll('#fam input,#fam select').forEach(function(el){el.value='';el.classList.remove('ok','bad')});
+ document.getElementById('msg').textContent='';
+}
+function back(){
+ document.getElementById('game').style.display='none';
+ document.getElementById('intro').style.display='block';
+}
+</script>
+</body>
+</html>
